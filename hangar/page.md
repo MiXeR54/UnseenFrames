@@ -88,4 +88,5 @@ Server owners can opt out for every plugin at once in `plugins/bStats/config.yml
 
 - Source, full documentation and issues: [GitHub](https://github.com/MiXeR54/UnseenFrames)
 - [Changelog](https://github.com/MiXeR54/UnseenFrames/blob/main/CHANGELOG.md)
+- By the same author: <a href="https://www.mc-status.com/en">MC-Status</a>, a free Minecraft server status checker with uptime history and a <a href="https://www.mc-status.com/en/servers">server list</a>
 - Licensed under [MIT](https://github.com/MiXeR54/UnseenFrames/blob/main/LICENSE)
